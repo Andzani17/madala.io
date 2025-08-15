@@ -1,0 +1,349 @@
+/* css/style.css */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #FFFFFF;
+    color: #000000;
+    margin: 0;
+    padding: 0;
+}
+
+header {
+    background-color: #8B4513; /* Brown */
+    padding: 15px 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+}
+
+.logo {
+    color: #FFFFFF;
+    font-size: 1.8em;
+    font-weight: bold;
+}
+
+nav {
+    display: flex;
+    align-items: center;
+}
+
+.menu-toggle {
+    font-size: 24px;
+    color: #FFFFFF;
+    cursor: pointer;
+    display: none; /* Hidden by default */
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    margin: 0;
+    padding: 0;
+}
+
+.nav-links li {
+    margin-left: 20px;
+}
+
+.nav-links a {
+    color: #FFFFFF;
+    text-decoration: none;
+    transition: color 0.3s;
+}
+
+.nav-links a:hover {
+    color: #D2B48C; /* Light brown */
+}
+
+.hero {
+    position: relative;
+    height: 500px;
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    background: url('images/background.jpg') no-repeat center/cover; /* Added background image */
+}
+
+.hero::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.5); /* Overlay for readability */
+}
+
+.hero-content {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    text-align: center;
+    color: #FFFFFF;
+    z-index: 1;
+}
+
+.hero-content h1 {
+    font-size: 3em;
+}
+
+.hero-content p {
+    font-size: 1.5em;
+}
+
+.hero button {
+    background-color: #8B4513;
+    color: #FFFFFF;
+    padding: 15px 30px;
+    border: none;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.hero button:hover {
+    background-color: #A0522D;
+}
+
+.overview {
+    padding: 60px 20px;
+    text-align: center;
+}
+
+.overview h2 {
+    color: #8B4513;
+    margin-bottom: 40px;
+}
+
+.service-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 20px;
+}
+
+.service-card {
+    background-color: #F5F5F5;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+    transition: transform 0.3s;
+}
+
+.service-card:hover {
+    transform: scale(1.05);
+}
+
+.service-card i {
+    font-size: 2.5em;
+    color: #8B4513;
+    margin-bottom: 10px;
+}
+
+.testimonials {
+    background-color: #8B4513;
+    color: #FFFFFF;
+    padding: 60px 20px;
+    text-align: center;
+}
+
+.testimonials h2 {
+    margin-bottom: 40px;
+}
+
+.testimonial-slider {
+    display: flex;
+    overflow: hidden;
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.testimonial-item {
+    min-width: 100%;
+    transition: transform 0.5s;
+}
+
+.testimonial-item p {
+    font-size: 1.2em;
+    font-style: italic;
+}
+
+.about-content {
+    padding: 60px 20px;
+    max-width: 900px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+.about-content h1 {
+    color: #8B4513;
+    margin-bottom: 20px;
+}
+
+.about-img {
+    max-width: 100%;
+    border-radius: 8px;
+    margin: 20px 0;
+}
+
+.mission {
+    margin-top: 40px;
+    padding: 20px;
+    background-color: #F5F5F5;
+    border-radius: 8px;
+}
+
+.mission i {
+    font-size: 2em;
+    color: #8B4513;
+}
+
+.services {
+    padding: 60px 20px;
+    text-align: center;
+}
+
+.services h1 {
+    color: #8B4513;
+    margin-bottom: 40px;
+}
+
+.service-list {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 30px;
+}
+
+.service-item {
+    background-color: #F5F5F5;
+    width: 300px;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+    transition: box-shadow 0.3s;
+}
+
+.service-item:hover {
+    box-shadow: 0 6px 12px rgba(0,0,0,0.2);
+}
+
+.service-item i {
+    font-size: 3em;
+    color: #8B4513;
+    margin-bottom: 10px;
+}
+
+.service-img {
+    max-width: 100%;
+    border-radius: 8px;
+    margin: 10px 0;
+}
+
+.service-item button {
+    background-color: #8B4513;
+    color: #FFFFFF;
+    padding: 10px 20px;
+    border: none;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.service-item button:hover {
+    background-color: #A0522D;
+}
+
+.contact {
+    padding: 60px 20px;
+    max-width: 600px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+.contact h1 {
+    color: #8B4513;
+    margin-bottom: 20px;
+}
+
+.contact form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.contact input, .contact textarea {
+    padding: 10px;
+    border: 1px solid #8B4513;
+    border-radius: 4px;
+}
+
+.contact button {
+    background-color: #8B4513;
+    color: #FFFFFF;
+    padding: 10px;
+    border: none;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.contact button:hover {
+    background-color: #A0522D;
+}
+
+.contact-info {
+    margin-top: 40px;
+    font-size: 1.1em;
+}
+
+.contact-info i {
+    color: #8B4513;
+    margin-right: 10px;
+}
+
+footer {
+    background-color: #8B4513;
+    color: #FFFFFF;
+    text-align: center;
+    padding: 20px;
+    margin-top: 40px;
+}
+
+@media (max-width: 768px) {
+    .menu-toggle {
+        display: block; /* Show hamburger on mobile */
+    }
+    .nav-links {
+        display: none; /* Hide navigation links by default on mobile */
+        position: absolute;
+        top: 60px;
+        left: 0;
+        width: 100%;
+        background-color: #8B4513;
+        flex-direction: column;
+        padding: 20px 0;
+    }
+    .nav-links.active {
+        display: flex; /* Show links when active */
+    }
+    .nav-links li {
+        margin: 10px 0;
+        text-align: center;
+    }
+    .service-grid {
+        grid-template-columns: 1fr;
+    }
+    .service-list {
+        flex-direction: column;
+        align-items: center;
+    }
+}
+
+@media (min-width: 769px) {
+    .menu-toggle {
+        display: none; /* Hide hamburger on laptops and larger */
+    }
+    .nav-links {
+        display: flex; /* Show navigation links on larger screens */
+    }
+}

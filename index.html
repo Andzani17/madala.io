@@ -1,0 +1,152 @@
+<!-- index.html (Home Page) -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Day by Day Renovations - Home</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <header>
+        <div class="logo">Day by Day Renovations</div>
+        <nav>
+            <div class="menu-toggle">
+                <i class="fas fa-bars"></i>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#home"><i class="fas fa-home"></i> Home</a></li>
+                <li><a href="#about"><i class="fas fa-info-circle"></i> About</a></li>
+                <li><a href="#services"><i class="fas fa-tools"></i> Services</a></li>
+                <li><a href="#contact"><i class="fas fa-envelope"></i> Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <h1>Transform Your Space Day by Day</h1>
+            <p>Expert renovations in painting, building, plastering, plumbing, and tree-felling.</p>
+            <button onclick="scrollToSection('services')">Get a Quote</button>
+        </div>
+    </section>
+    <section class="overview" id="services">
+        <h2>Our Services</h2>
+        <div class="service-grid">
+            <div class="service-card">
+                <i class="fas fa-paint-roller"></i>
+                <h3>Painting</h3>
+                <p>Professional interior and exterior painting services.</p>
+            </div>
+            <div class="service-card">
+                <i class="fas fa-hammer"></i>
+                <h3>Building</h3>
+                <p>Custom building and construction solutions.</p>
+            </div>
+            <div class="service-card">
+                <i class="fas fa-trowel"></i>
+                <h3>Plastering</h3>
+                <p>Smooth and durable plastering for walls and ceilings.</p>
+            </div>
+            <div class="service-card">
+                <i class="fas fa-wrench"></i>
+                <h3>Plumbing</h3>
+                <p>Reliable plumbing installations and repairs.</p>
+            </div>
+            <div class="service-card">
+                <i class="fas fa-tree"></i>
+                <h3>Tree-Felling</h3>
+                <p>Safe and efficient tree removal services.</p>
+            </div>
+        </div>
+    </section>
+    <section class="testimonials">
+        <h2>What Our Clients Say</h2>
+        <div class="testimonial-slider">
+            <div class="testimonial-item">
+                <p>"Excellent service and quality work!" - Client A</p>
+            </div>
+            <div class="testimonial-item">
+                <p>"Transformed our home beautifully." - Client B</p>
+            </div>
+            <div class="testimonial-item">
+                <p>"Professional and reliable team." - Client C</p>
+            </div>
+        </div>
+    </section>
+    <section class="about-content" id="about">
+        <h1>About Us</h1>
+        <p>Day by Day Renovations is a trusted name in home and commercial renovations. Specializing in painting, building, plastering, plumbing, and tree-felling, we deliver high-quality services with attention to detail.</p>
+        <p>Founded in 2015, our team of experienced professionals is committed to transforming spaces one day at a time. We use top-grade materials and modern techniques to ensure lasting results.</p>
+        <img src="images/placeholder-about.jpg" alt="About Us Image" class="about-img">
+        <div class="mission">
+            <i class="fas fa-hard-hat"></i>
+            <h2>Our Mission</h2>
+            <p>To provide reliable, affordable renovation services that exceed client expectations.</p>
+        </div>
+    </section>
+    <section class="services" id="services-detailed">
+        <h1>Our Renovation Services</h1>
+        <div class="service-list">
+            <div class="service-item">
+                <i class="fas fa-paint-roller"></i>
+                <h2>Painting</h2>
+                <p>High-quality painting for interiors and exteriors. Starting from R500 per room.</p>
+                <img src="images/madala7.jpeg" alt="Painting Service" class="service-img">
+                <button onclick="requestQuote('Painting', 500)">Request Quote <i class="fas fa-file-invoice"></i></button>
+            </div>
+            <div class="service-item">
+                <i class="fas fa-hammer"></i>
+                <h2>Building</h2>
+                <p>Custom building projects, big or small. Starting from R10,000.</p>
+                <img src="images/madala6.jpeg" alt="Building Service" class="service-img">
+                <button onclick="requestQuote('Building', 10000)">Request Quote <i class="fas fa-file-invoice"></i></button>
+            </div>
+            <div class="service-item">
+                <i class="fas fa-trowel"></i>
+                <h2>Plastering</h2>
+                <p>Expert plastering for smooth finishes. Starting from R300 per sqm.</p>
+                <img src="images/madala4.jpeg" alt="Plastering Service" class="service-img">
+                <button onclick="requestQuote('Plastering', 300)">Request Quote <i class="fas fa-file-invoice"></i></button>
+            </div>
+            <div class="service-item">
+                <i class="fas fa-wrench"></i>
+                <h2>Plumbing</h2>
+                <p>Full plumbing services and repairs. Starting from R800.</p>
+                <img src="images/madala1.jpeg" alt="Plumbing Service" class="service-img">
+                <button onclick="requestQuote('Plumbing', 800)">Request Quote <i class="fas fa-file-invoice"></i></button>
+            </div>
+            <div class="service-item">
+                <i class="fas fa-tree"></i>
+                <h2>Tree-Felling</h2>
+                <p>Safe tree removal and pruning. Starting from R1,500 per tree.</p>
+                <img src="images/placeholder-tree-felling.jpg" alt="Tree-Felling Service" class="service-img">
+                <button onclick="requestQuote('Tree-Felling', 1500)">Request Quote <i class="fas fa-file-invoice"></i></button>
+            </div>
+        </div>
+    </section>
+    <section class="contact" id="contact">
+        <h1>Contact Us</h1>
+        <p>Ready to renovate? Get in touch today!</p>
+        <form id="contactForm">
+            <input type="text" placeholder="Your Name" required>
+            <input type="email" placeholder="Your Email" required>
+            <input type="tel" placeholder="Your Phone" required>
+            <textarea placeholder="Your Message" rows="5" required></textarea>
+            <button type="submit">Send Message <i class="fas fa-paper-plane"></i></button>
+        </form>
+        <div class="contact-info">
+            <i class="fas fa-map-marker-alt"></i>
+            <p>Johannesburg, South Africa</p>
+            <i class="fas fa-phone"></i>
+            <p>+27 123 456 789</p>
+            <i class="fas fa-envelope"></i>
+            <p>info@daybydayrenovations.co.za</p>
+        </div>
+    </section>
+    <footer>
+        &copy; 2025 Day by Day Renovations. All rights reserved.
+    </footer>
+    <script src="js/script.js"></script>
+</body>
+</html>
